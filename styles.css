@@ -1,0 +1,127 @@
+/* ======================= BASE ======================= */
+:root {
+    --bg: #071127;
+    --card: #0b1220;
+    --accent: #10b981;
+    --muted: #9ca3af;
+    --glass: rgba(255, 255, 255, 0.03);
+    --radius: 12px;
+    font-family: Inter, system-ui, Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: linear-gradient(180deg, #071127 0%, #05202b 100%);
+    color: #e6eef6;
+    font-family: var(--font-family, Inter, system-ui, Arial, sans-serif);
+}
+
+/* ======================= HEADER ======================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.25rem;
+    background: transparent;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.25rem;
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+header a.logout {
+    color: var(--accent);
+    text-decoration: none;
+    padding: 0.35rem 0.6rem;
+    border-radius: 8px;
+    background: rgba(16, 185, 129, 0.06);
+    font-weight: bold;
+}
+
+/* ======================= MAIN ======================= */
+main {
+    padding: 1rem 1.25rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ======================= CARDS ======================= */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.card {
+    background: var(--card);
+    padding: 1rem;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.card h3 {
+    margin: 0.1rem 0 0.5rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+}
+
+.card p {
+    font-size: 1.35rem;
+    margin: 0;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+/* ======================= WATER USAGE ======================= */
+/* .chart-section {
+    background: var(--card);
+    padding: 1rem 1.5rem;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    margin-top: 2rem;
+}
+
+.chart-section h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--accent);
+}
+
+canvas {
+    width: 100% !important;
+    height: 300px !important;
+    background: #0b1220;
+    border-radius: var(--radius);
+} */
+
+/* Water usage text */
+/* .water-usage-display {
+    margin-top: 1rem;
+    text-align: center;
+    color: var(--muted);
+}
+
+.water-usage-display p {
+    margin: 0.3rem 0;
+    font-size: 1rem;
+} */
+
+/* ======================= RESPONSIVE ======================= */
+/* @media (max-width: 900px) {
+    canvas {
+        height: 220px !important;
+    }
+} */
